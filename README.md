@@ -15,10 +15,9 @@ The program dynamically generates a 10x10 grid, randomly places a fleet of ships
 
 ## 🛠️ Built With
 * **MIPS32 Assembly**
-* Tested and run on standard MIPS simulators (MARS / QtSpim).
 
 ## 🚀 How to Run
-To execute this code, you will need a MIPS emulator like **MARS (MIPS Assembler and Runtime Simulator)** or **QtSpim**.
+To execute this code, you will need **MARS (MIPS Assembler and Runtime Simulator)**.
 
 1. Download and open your preferred MIPS emulator.
 2. Open the `start.s` file in the emulator.
