@@ -1,6 +1,6 @@
 # 🚢 MIPS32 Battleship Simulation
 
-> **Note:** This is a 1st-year computer science university project. The code comments are written in French, but the documentation below is in English.
+> **Note:** This is a 1st-year school project built by a team of 2 students [Alexis Danrée](https://github.com/AgentOutsiders) and [Maxime Peignier](https://github.com/rmax3iu). The code is in French. The code comments are written in French, but the documentation below is in English.
 
 ## 📌 About The Project
 This project is an automated simulation of the classic game **Battleship** (Bataille Navale), written entirely in **MIPS32 Assembly**. 
